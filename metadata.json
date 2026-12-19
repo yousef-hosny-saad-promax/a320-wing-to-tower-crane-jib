@@ -1,0 +1,6 @@
+{
+  "name": "A320 Wing-to-Tower-Crane Jib",
+  "description": "Interactive 3D structural loads visualization simulator comparing an Airbus A320 semi-wing cantilever and a horizontal tower crane jib using Three.js and real-time Euler-Bernoulli beam analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
